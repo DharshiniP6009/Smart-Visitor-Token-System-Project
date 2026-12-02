@@ -1,10 +1,10 @@
-# 🏷️ Smart Visitor Token System
+# Smart Visitor Token System
 
 > An Arduino-based RFID visitor management system that automatically assigns token numbers to visitors upon card tap, with LCD display feedback and admin controls via a 4×4 keypad.
 
 ---
 
-## 📸 Project Demo
+## Project Demo
 
 ![Smart Visitor Token System](docs/images/project_overview.jpg)
 
@@ -12,7 +12,7 @@ The system in action — RFID card tap registers a visitor and displays their to
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 - [About the Project](#about-the-project)
 - [Features](#features)
@@ -28,7 +28,7 @@ The system in action — RFID card tap registers a visitor and displays their to
 
 ---
 
-## 📖 About the Project
+## About the Project
 
 The **Smart Visitor Token System** is a low-cost, embedded solution for managing visitors in offices, hospitals, schools, or any public-facing institution. Instead of manual token distribution, visitors simply tap their RFID card/tag and instantly receive an assigned token number shown on the LCD display.
 
@@ -36,17 +36,17 @@ Built using Arduino and common off-the-shelf components, this system is easy to 
 
 ---
 
-## ✨ Features
+## Features
 
 | Feature | Description |
 |---|---|
-| 🪪 RFID Registration | Tap any RFID card/tag to register and get a token |
-| 🔁 Check-in / Check-out | Returning card tap toggles visitor presence status |
-| 🖥️ LCD Feedback | 16×2 LCD shows token number and status messages |
-| ⌨️ Keypad Admin Menu | Admin can view counts, list visitors, and reset the system |
-| 🔐 PIN Protection | Admin menu protected by a 4-digit PIN |
-| 🔔 Buzzer Alerts | Audio feedback for successful tap, errors, and exits |
-| 💾 Supports 50 Visitors | Tracks up to 50 unique RFID cards in memory |
+|  RFID Registration | Tap any RFID card/tag to register and get a token |
+|  Check-in / Check-out | Returning card tap toggles visitor presence status |
+|  LCD Feedback | 16×2 LCD shows token number and status messages |
+|  Keypad Admin Menu | Admin can view counts, list visitors, and reset the system |
+|  PIN Protection | Admin menu protected by a 4-digit PIN |
+|  Buzzer Alerts | Audio feedback for successful tap, errors, and exits |
+|  Supports 50 Visitors | Tracks up to 50 unique RFID cards in memory |
 
 ---
 
@@ -79,9 +79,9 @@ Built using Arduino and common off-the-shelf components, this system is easy to 
 | MISO | D12 |
 | RST | D9 |
 | GND | GND |
-| 3.3V | 3.3V ⚠️ |
+| 3.3V | 3.3V  |
 
-> ⚠️ **Important:** MFRC522 operates at **3.3V**, not 5V. Connect VCC to the Arduino's 3.3V pin only.
+> **Important:** MFRC522 operates at **3.3V**, not 5V. Connect VCC to the Arduino's 3.3V pin only.
 
 ---
 
@@ -117,7 +117,7 @@ Built using Arduino and common off-the-shelf components, this system is easy to 
 | Col 2 | D13 (shared with SPI SCK — reconfigure if conflict) |
 | Col 3 | D12 |
 
-> 💡 If you encounter SPI conflicts on D12/D13, remap keypad columns to other free digital pins and update the sketch accordingly.
+ If you encounter SPI conflicts on D12/D13, remap keypad columns to other free digital pins and update the sketch accordingly.
 
 ---
 
@@ -136,7 +136,7 @@ See [`schematics/circuit_diagram.pdf`](schematics/circuit_diagram.pdf) for the f
 
 ---
 
-## 💻 Software Requirements
+## Software Requirements
 
 - [Arduino IDE](https://www.arduino.cc/en/software) (v1.8.x or v2.x)
 - Required Libraries (install via Arduino IDE Library Manager):
@@ -146,7 +146,7 @@ See [`schematics/circuit_diagram.pdf`](schematics/circuit_diagram.pdf) for the f
 
 ---
 
-## 🚀 Installation
+## Installation
 
 ### 1. Clone this repository
 
@@ -215,7 +215,7 @@ Visitor arrives
 
 ---
 
-## 🔐 Admin Controls
+## Admin Controls
 
 Enter admin mode by pressing **`A`** on the keypad and entering your PIN (default: `1234`).
 
@@ -230,7 +230,7 @@ Enter admin mode by pressing **`A`** on the keypad and entering your PIN (defaul
 
 ---
 
-## 📁 File Structure
+## File Structure
 
 ```
 smart-visitor-token-system/
@@ -268,7 +268,7 @@ smart-visitor-token-system/
 
 ---
 
-## 🤝 Contributing
+## Contributing
 
 Contributions are welcome! Please read [`CONTRIBUTING.md`](CONTRIBUTING.md) for guidelines.
 
@@ -280,17 +280,17 @@ Contributions are welcome! Please read [`CONTRIBUTING.md`](CONTRIBUTING.md) for 
 
 ---
 
-## 📄 License
+## License
 
 This project is licensed under the **MIT License** — see the [LICENSE](LICENSE) file for details.
 
 ---
 
-## 👤 Author
+## Author
 
-**[Your Name]**
-- GitHub: [@YOUR_USERNAME](https://github.com/YOUR_USERNAME)
+Dharshni P
+- GitHub: github.com/DharshiniP6009
 
 ---
 
-*Built with ❤️ using Arduino, RFID, and a lot of jumper wires.*
+*Built using Arduino, RFID, and a lot of jumper wires.*
